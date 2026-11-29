@@ -522,6 +522,10 @@ body:not(.study-mode) .btn-material-toggle,body:not(.study-mode) .material-panel
 .mat-block .material-title{font-size:1em;margin-bottom:8px}
 .mat-block ul{margin:6px 0 0 18px}.mat-block li{margin-bottom:4px}
 .mat-block b{color:#adf}
+.mat-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}.mat-chip{background:#2a2540;border:1px solid #5a4a8a;color:#dcd0ff;border-radius:16px;padding:5px 11px;font-size:.78em;cursor:pointer}.mat-chip small{color:#9a90c0}
+.mat-cat{margin-bottom:10px}.mat-cat-h{font-size:1.02em;font-weight:800;color:#fc6;border-bottom:2px solid #5a4a8a;padding:4px 2px;margin:16px 0 10px}.mat-cat-h small{color:#889;font-weight:400;font-size:.75em;margin-left:6px}
+.mat-embed{margin-bottom:8px}.mat-embed summary{cursor:pointer;color:#cbf;font-size:.88em;padding:6px 8px;background:#1d1b30;border:1px solid #444;border-radius:8px}.mat-embed[open] summary{border-bottom-left-radius:0;border-bottom-right-radius:0}.mat-embed .mat-block{border-top-left-radius:0;border-top-right-radius:0;margin-bottom:0}
+body.girls-mode .mat-cat-h{color:#e8b4c8;border-color:#8a5a73}body.girls-mode .mat-chip{background:#3a2a38;border-color:#8a5a73;color:#f0d8e2}body.girls-mode .mat-embed summary{background:#30242f;border-color:#6f5468;color:#e8b4c8}
 .btn-almanac-main{background:linear-gradient(135deg,#6a2a2a,#8a3a3a);box-shadow:0 4px 15px rgba(138,58,58,.5);margin-top:10px}
 .alm-card{background:#151525;border:1px solid #444;border-left:4px solid #a33;border-radius:8px;padding:12px 14px;margin-bottom:14px;font-size:.85em;line-height:1.65;color:#ccc}
 .alm-card h4{color:#fc6;font-size:1.05em;margin-bottom:6px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
@@ -893,7 +897,7 @@ body.dev-flip #screen-game,body.dev-flip #pvp-twl .pt-wrap,body.dev-flip #co-pr{
 <p style="margin-top:8px" class="rage"><b>RAGE:</b> salah +20 (Easy) / +15 (Hard), benar −4 / −6 (Hard), threat passed −5. <b>Rage 100 = INSTANT KO</b>. Menutup buku PR <b>tanpa menjawab</b> (saat tidak ada ancaman/peringatan) = +3 rage dan −2 detik, jadi tidak bisa dipakai untuk mengganti soal. Sebagian rage malam sebelumnya <b>terbawa</b> ke malam berikutnya (Easy 30%, Hard 50%).</p>
 <p style="margin-top:8px;color:#fa8"><b>📷 CCTV:</b> pantau 3 ruang — Kamar, Dapur, Ruang Tamu (tombol 1/2/3). Saat TWLINS mulai bergerak CCTV <b>berbunyi bip</b>, tombol 📷 berkedip, dan terdengar <b>petunjuk suara sesuai ruangnya</b> (ketukan pintu, ketukan kaca, atau garukan; kecuali serangan senyap di Hard), jadi CCTV tidak wajib dibuka. Sosoknya juga terlihat di ruang tempat ia lewat. Ruang tamu = akan mengetuk <b>pintu</b> · Dapur = <b>jendela</b> · Kamar = <b>kolong kasur</b>. Serangan <b>dari belakang</b> tidak punya tanda CCTV sama sekali. Itu tanda untuk bersiap.</p>
 <p style="margin-top:8px;color:#c9f"><b>⚔️ PVP 2 Pemain:</b> 4 malam, <b>peran bertukar tiap malam</b> (Siswa ↔ TWLINS). Sebelum mulai ada <b>Ban &amp; Pick</b>: tiap pemain mem-ban 2 serangan TWLINS dan 1 class Siswa lawan, lalu memilih 1 class Siswa dan 1 class TWLINS. Waktu malam tetap (Easy 180 detik · Hard 220 detik), soal tidak dibatasi, dan jawaban benar menambah poin, bukan waktu. Skor: +1 per jawaban benar, +8 bila Siswa selamat atau TWLINS menangkap. Skor 4 malam digabung, yang tertinggi menang. TWLINS bisa menjelajah Dapur, Ruang Tamu, Kamar, dan Bawah Kasur untuk boost, dan membuka 10 serangan bertahap. Status Siswa yang terlihat TWLINS tertunda 3 detik dan tidak menampilkan pertahanan.</p>
-<p style="margin-top:8px;color:#8d8"><b>🎓 Study Mode:</b> latihan semua soal (Easy + Hard) tanpa waktu dan tanpa ancaman, dengan panel materi 1–13.</p>
+<p style="margin-top:8px;color:#8d8"><b>🎓 Study Mode:</b> latihan semua soal (Easy + Hard) tanpa waktu dan tanpa ancaman, dengan panel materi 1–19.</p>
 <p style="margin-top:8px;color:#f88"><b>Mode HARD:</b> tanpa jeda antar-tombol · jendela 3,5s · dari belakang 4s · rage floor 0/10/20 + 50% rage terbawa · salah = −3s · multi-threat 35%</p>
 <p style="margin-top:8px;color:#888">Keyboard: A sembunyi · S kunci pintu · D gorden · G lampu · Q CCTV · 1/2/3 ganti CCTV · Z PR · Esc tutup PR (tanpa jawab = penalti kecil) · M mute suara</p>
 <p style="margin-top:8px;color:#a88"><b>⚠️ Peringatan:</b> Mengandung efek kilat dan flash. Tidak disarankan untuk penderita epilepsi photosensitive. Tantangan pengucapan butuh mikrofon (boleh dilewati).</p>
@@ -1161,7 +1165,7 @@ body.dev-flip #screen-game,body.dev-flip #pvp-twl .pt-wrap,body.dev-flip #co-pr{
 <div class="learn-tabs">
 <div class="learn-tab active" data-tab="intro" onclick="switchLearnTab('intro')"><span class="dot" id="dot-intro"></span>📖 Pengantar</div>
 <div class="learn-tab" data-tab="almanac" onclick="switchLearnTab('almanac')">📕 Almanac</div>
-<div class="learn-tab" data-tab="materi" onclick="switchLearnTab('materi')">📚 Materi (1–13)</div>
+<div class="learn-tab" data-tab="materi" onclick="switchLearnTab('materi')">📚 Materi (1–19)</div>
 <div class="learn-tab" data-tab="mono" onclick="switchLearnTab('mono')"><span class="dot" id="dot-mono"></span>🔤 Monophthong (12)</div>
 <div class="learn-tab" data-tab="diph" onclick="switchLearnTab('diph')"><span class="dot" id="dot-diph"></span>🌊 Diphthong (5)</div>
 <div class="learn-tab" data-tab="pvp" onclick="switchLearnTab('pvp')">⚔️ Panduan PVP</div>
@@ -1188,7 +1192,7 @@ Bunyi vokal yang <b>meluncur</b> dari satu posisi ke posisi lain. Contoh: /aɪ/ 
 <p>📌 <b>Klik setiap simbol</b> untuk mendengar pengucapan (audio native AmE via Dictionary API).</p>
 <p>📌 Setiap fonem punya contoh kata — klik untuk dengar berulang.</p>
 <p>📌 Kartu akan <b>bertanda ✓</b> setelah dipelajari.</p>
-<p>📌 Tab <b>📚 Materi (1–13)</b> berisi seluruh buku materi — hanya tersedia di sini, tidak di dalam permainan.</p>
+<p>📌 Tab <b>📚 Materi (1–19)</b> berisi seluruh buku materi, dikelompokkan per kategori — hanya tersedia di sini, tidak di dalam permainan. Materi Monophthong dan Diphthong juga ada di tab masing-masing.</p>
 <p>📌 Setelah selesai, tekan tombol merah di bawah untuk kembali ke menu dan memilih mode.</p>
 <div class="learn-btn-row">
 <button class="btn-learn-next" onclick="switchLearnTab('mono')">Lanjut ke Monophthong →</button>
@@ -1214,6 +1218,7 @@ Bunyi vokal yang <b>meluncur</b> dari satu posisi ke posisi lain. Contoh: /aɪ/ 
 </div>
 <h4 style="margin:12px 0 6px;color:#fc6">👄 Posisi Lidah & Bibir</h4><div class="mouth-panel" id="mono-mouth"></div>
 <div class="phoneme-grid" id="mono-grid"></div>
+<div id="mono-materi"></div>
 <div class="learn-btn-row">
 <button class="btn-learn-done" onclick="markTabDone('mono')">✓ Sudah Paham</button>
 <button class="btn-learn-next" onclick="switchLearnTab('diph')">Lanjut ke Diphthong →</button>
@@ -1231,6 +1236,7 @@ Bunyi vokal yang <b>meluncur</b> dari satu posisi ke posisi lain. Contoh: /aɪ/ 
 <p style="font-size:.78em;color:#888;font-style:italic">Klik setiap kartu untuk mendengar kata dengan diftong tersebut.</p>
 <h4 style="margin:12px 0 6px;color:#fc6">👄 Jalur Luncur Lidah & Bibir</h4><div class="mouth-panel" id="diph-vis"></div>
 <div class="phoneme-grid" id="diph-grid"></div>
+<div id="diph-materi"></div>
 <div class="learn-btn-row">
 <button class="btn-learn-done" onclick="markTabDone('diph')">✓ Sudah Paham</button>
 <button class="btn-learn-next" onclick="switchLearnTab('practice')">Lanjut ke Latihan →</button>
@@ -3216,11 +3222,34 @@ function renderAlmanac(){
    '<li>Fonem yang sering salah muncul lagi sebagai pemanasan di malam berikutnya. Atur bantuan pemula dan aksesibilitas di ⚙️ Pengaturan.</li></ol></div>';
   el.innerHTML=SETTINGS.girls?almGirlsTxt(h):h;
 }
+const MAT_CATS=[
+ {id:'mono',ic:'🔤',name:'Monophthong',ids:[1,2,3],tab:'mono'},
+ {id:'diph',ic:'🌊',name:'Diphthong',ids:[4],tab:'diph'},
+ {id:'pola',ic:'🎧',name:'Perbandingan, Ritme & Ejaan',ids:[5,6,7,8,9]},
+ {id:'kons',ic:'👄',name:'Konsonan & Artikulasi',ids:[10,11,12,13]},
+ {id:'proses',ic:'⚙️',name:'Proses Fonologis',ids:[14,15,16,17,18,19]}
+];
+function matRange(ids){return ids.length>1?('Materi '+ids[0]+'–'+ids[ids.length-1]):('Materi '+ids[0])}
+function matCatOf(n){return MAT_CATS.find(c=>c.ids.indexOf(+n)>=0)}
 function renderMateri(){
   const el=document.getElementById('learn-materi');if(!el||el.dataset.ready)return;el.dataset.ready='1';
-  let h='<h3>Buku Materi Lengkap <span class="badge">13 MATERI</span></h3><p>Semua materi ada di sini. <b>Di dalam permainan buku materi tidak tersedia</b>, jadi baca dulu sebelum main. Tag "Materi N" di atas tiap soal menunjuk ke materi di bawah ini.</p>';
-  for(const k of Object.keys(MATERIALS)){const m=MATERIALS[k];h+='<div class="mat-block" id="mat-'+k+'"><div class="material-title">'+m.title+'</div><div class="material-content">'+ameize(m.content)+'</div></div>'}
+  const total=Object.keys(MATERIALS).length;
+  let h='<h3>Buku Materi Lengkap <span class="badge">'+total+' MATERI</span></h3><p>Semua materi ada di sini, dikelompokkan per kategori. <b>Di dalam permainan buku materi tidak tersedia</b>, jadi baca dulu sebelum main. Tag "Materi N" di atas tiap soal menunjuk ke materi di bawah ini.</p>';
+  h+='<div class="mat-chips">'+MAT_CATS.map(c=>'<button class="mat-chip" onclick="matJump(\''+c.id+'\')">'+c.ic+' '+c.name+' <small>('+matRange(c.ids)+')</small></button>').join('')+'</div>';
+  for(const c of MAT_CATS){
+    h+='<div class="mat-cat" id="matcat-'+c.id+'"><div class="mat-cat-h">'+c.ic+' '+c.name+' <small>'+matRange(c.ids)+'</small></div>';
+    for(const k of c.ids){const m=MATERIALS[k];if(!m)continue;h+='<div class="mat-block" id="mat-'+k+'"><div class="material-title">'+m.title+'</div><div class="material-content">'+ameize(m.content)+'</div></div>'}
+    h+='</div>';
+  }
+  const lost=Object.keys(MATERIALS).filter(k=>!matCatOf(k));
+  if(lost.length){h+='<div class="mat-cat"><div class="mat-cat-h">📌 Lainnya</div>'+lost.map(k=>'<div class="mat-block" id="mat-'+k+'"><div class="material-title">'+MATERIALS[k].title+'</div><div class="material-content">'+ameize(MATERIALS[k].content)+'</div></div>').join('')+'</div>'}
   el.innerHTML=h;
+}
+function matJump(id){const e=document.getElementById('matcat-'+id);if(e)e.scrollIntoView({behavior:'smooth',block:'start'})}
+function matEmbed(elId,catId){
+  const el=document.getElementById(elId);if(!el||el.dataset.ready)return;el.dataset.ready='1';
+  const c=MAT_CATS.find(x=>x.id===catId);if(!c)return;
+  el.innerHTML='<h4 style="margin:14px 0 6px;color:#fc6">📚 Materi '+c.name+' <small style="color:#889;font-weight:400">('+matRange(c.ids)+')</small></h4>'+c.ids.filter(k=>MATERIALS[k]).map(k=>'<details class="mat-embed"><summary>'+MATERIALS[k].title+'</summary><div class="mat-block"><div class="material-content">'+ameize(MATERIALS[k].content)+'</div></div></details>').join('')+'<div style="margin:6px 0"><button class="btn-secondary" style="padding:4px 10px;font-size:.8em" onclick="switchLearnTab(\'materi\');setTimeout(()=>matJump(\''+c.id+'\'),60)">Lihat di tab Materi →</button></div>';
 }
 function openMateri(n){openLearning();switchLearnTab('materi');setTimeout(()=>{const e=document.getElementById('mat-'+n);if(e)e.scrollIntoView({behavior:'smooth',block:'start'})},60)}
 function matTitle(n){const m=MATERIALS[n];return m?m.title.replace(/^[^A-Za-z0-9]*/,''):('Materi '+n)}
@@ -3231,8 +3260,8 @@ function switchLearnTab(tab){
   document.getElementById('learn-'+tab).classList.add('active');
   if(tab==='materi')renderMateri();
   if(tab==='almanac')renderAlmanac();
-  if(tab==='mono')renderMonoGrid();
-  if(tab==='diph')renderDiphGrid();
+  if(tab==='mono'){renderMonoGrid();matEmbed('mono-materi','mono')}
+  if(tab==='diph'){renderDiphGrid();matEmbed('diph-materi','diph')}
   if(tab==='practice')renderPractice();
   if(tab==='pvp')renderPvpGuide();
 }
@@ -5823,9 +5852,11 @@ async function sgDel(k){try{await FR.remove('sg/'+k);glInbox()}catch(e){glNote('
 async function glSgBadge(){
   try{const o=await FR.get('sg')||{},seen=+(localStorage.getItem('twlins_sg_seen')||0);const n=Object.keys(o).filter(k=>(o[k].ts||0)>seen).length;const b=$c('glt-inbox');if(b&&n)b.textContent='📬 Surat ('+n+' baru)'}catch(e){}
 }
+/* Config Firebase bawaan (web config bukan rahasia; keamanan ada di Rules database). Pemain bisa menimpa lewat ⚙️ Config Firebase (opsional). */
+const DEFAULT_FB_CFG={apiKey:"AIzaSyCFC8VSezu_tIlH014S8eOTM_58jRWRogE",authDomain:"twlins.firebaseapp.com",databaseURL:"https://twlins-default-rtdb.firebaseio.com",projectId:"twlins",storageBucket:"twlins.firebasestorage.app",messagingSenderId:"695787488758",appId:"1:695787488758:web:6bc9a7c4002da426eaf3d7",measurementId:"G-3FT5CERPSF"};
 function coopFbCfg(){
   let t='';try{t=localStorage.getItem('twlins_fb_config')||''}catch(e){}
-  if(!t.trim())return null;
+  if(!t.trim())return DEFAULT_FB_CFG;
   try{return JSON.parse(t)}catch(e){}
   try{return (new Function('return ('+t.replace(/^\s*(const|var|let)\s+\w+\s*=\s*/,'').replace(/;\s*$/,'')+')'))()}catch(e){return null}
 }
@@ -5875,7 +5906,7 @@ function openCoop(){
 function coopTpChange(){Net.tpKind=$c('co-tp').value}
 function coopSaveCfg(){
   const t=$c('co-fbcfg').value;try{localStorage.setItem('twlins_fb_config',t)}catch(e){}
-  const c=coopFbCfg();$c('co-cfgstat').textContent=c&&c.databaseURL?'✅ Tersimpan':'⚠️ Config tidak terbaca / tanpa databaseURL';
+  const c=coopFbCfg();$c('co-cfgstat').textContent=!t.trim()?'✅ Memakai config bawaan game':(c&&c.databaseURL?'✅ Config sendiri tersimpan':'⚠️ Config tidak terbaca / tanpa databaseURL');
 }
 function coopErr(m){$c('co-err').textContent=m}
 function coopCode(){return Math.random().toString(36).replace(/[^a-z0-9]/g,'').toUpperCase().slice(0,4).padEnd(4,'X')}
@@ -6827,8 +6858,8 @@ window.addEventListener('DOMContentLoaded',()=>{updateAchBtn();loadSettings();re
 <div id="coop-main">
 <div id="co-inv"></div>
 <div class="co-note"><b>Siswa</b> mengerjakan PR sambil bertahan (sembunyi, pintu, gorden, kunci, lampu, CCTV) dan mendapat poin bila selamat sampai pagi. <b>TWLINS</b> adalah pemain lain: semua serangan datang dari dia. Ia mengumpulkan <b>Shadow Points</b> dengan menjawab soal fonetik sendiri, lalu memakainya untuk menyerang. TWLINS mendapat poin besar kalau Rage Siswa mencapai 100% atau Siswa tertangkap. Tidak ada ancaman otomatis. Permainan 4 malam, peran bertukar tiap malam, dan pemenang ditentukan dari skor gabungan. Ada tahap Ban &amp; Pick setelah host menekan Mulai. 12 serangan yang terbuka bertahap; TWLINS bisa pindah ruangan (Dapur +SP, Ruang Tamu cooldown ×0,75, Kamar &amp; Bawah Kasur terlihat di CCTV). Tanpa night modifier acak.</div>
-<div class="co-sec"><h4>Koneksi</h4><div class="co-row"><label>Jalur: <select id="co-tp" onchange="coopTpChange()"><option value="fb">Firebase (2 perangkat)</option><option value="bc">Tes lokal (2 tab di 1 browser)</option></select></label> <button class="btn-secondary dbtn" onclick="document.getElementById('co-fbbox').style.display=document.getElementById('co-fbbox').style.display==='none'?'block':'none'">⚙️ Config Firebase</button></div>
-<div id="co-fbbox" style="display:none"><div class="co-row"><textarea id="co-fbcfg" placeholder='Tempel firebaseConfig di sini, mis. {"apiKey":"...","authDomain":"...","databaseURL":"https://xxx-default-rtdb.firebaseio.com","projectId":"..."}'></textarea></div><div class="co-row"><button class="btn-primary dbtn" onclick="coopSaveCfg()">Simpan config</button><span id="co-cfgstat" class="co-note"></span></div><div class="co-note">Buat project Firebase (gratis) → aktifkan <b>Authentication → Anonymous</b> dan <b>Realtime Database</b>. Rules: <code>{"rules":{"twlins_co":{".read":"auth!=null",".write":"auth!=null"}}}</code></div></div></div>
+<div class="co-sec"><h4>Koneksi</h4><div class="co-row"><label>Jalur: <select id="co-tp" onchange="coopTpChange()"><option value="fb">Firebase (2 perangkat)</option><option value="bc">Tes lokal (2 tab di 1 browser)</option></select></label> <button class="btn-secondary dbtn" onclick="document.getElementById('co-fbbox').style.display=document.getElementById('co-fbbox').style.display==='none'?'block':'none'">⚙️ Config Firebase (opsional)</button></div>
+<div id="co-fbbox" style="display:none"><div class="co-row"><textarea id="co-fbcfg" placeholder='Kosongkan untuk memakai config bawaan game. Atau tempel firebaseConfig sendiri, mis. {"apiKey":"...","authDomain":"...","databaseURL":"https://xxx-default-rtdb.firebaseio.com","projectId":"..."}'></textarea></div><div class="co-row"><button class="btn-primary dbtn" onclick="coopSaveCfg()">Simpan config</button><span id="co-cfgstat" class="co-note"></span></div><div class="co-note">Tidak perlu diisi: game sudah tersambung ke server bawaan. Kosongkan kolom lalu tekan Simpan untuk kembali ke config bawaan.</div><div class="co-note">Untuk server sendiri: buat project Firebase (gratis) → aktifkan <b>Authentication → Anonymous</b> dan <b>Realtime Database</b>. Rules: <code>{"rules":{"twlins_co":{".read":"auth!=null",".write":"auth!=null"}}}</code></div></div></div>
 <div class="co-sec"><h4>🔗 Buat Room (kamu jadi host)</h4><div class="co-row"><label>Mode: <select id="co-mode"><option value="easy">Easy</option><option value="hard">Hard</option></select></label><label>Peranmu di malam 1: <select id="co-role"><option value="siswa">📖 Siswa</option><option value="twlins">🎭 TWLINS</option><option value="acak">Acak</option></select></label></div><div class="co-row"><button class="btn-primary" onclick="coopCreate()">Buat Room</button></div></div>
 <div class="co-sec"><h4>🎟️ Gabung</h4><div class="co-row"><input id="co-code" maxlength="4" placeholder="KODE" style="width:90px;text-transform:uppercase;text-align:center;font-weight:800"><button class="btn-primary" onclick="coopJoin()">Gabung</button></div></div>
 <div id="co-err" style="color:#f88;font-size:.85em;min-height:1.2em"></div>
